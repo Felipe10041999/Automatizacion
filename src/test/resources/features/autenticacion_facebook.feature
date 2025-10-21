@@ -1,10 +1,10 @@
 #language:es
   #author: JohnRendon
 
-  Característica: Autenticacion en la pagina de Facebook
-    Como usuario de Facebook
-    Quiero autenticarme en el portal de Facebook
-    Para poder acceder al contenido y funcionalidades disponibles en mi cuenta.
+Característica: Autenticacion en la pagina de Facebook
+  Como usuario de Facebook
+  Quiero autenticarme en el portal de Facebook
+  Para poder acceder al contenido y funcionalidades disponibles en mi cuenta.
 
   @autenticacion
 

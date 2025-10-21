@@ -1,10 +1,10 @@
 #language:es
   #author: FelipeMosquera
 
-  Característica: Consulta de usuarios en la pagina web de Sport10
-    Como administrador de la pagina web
-    Quiero consultar los usuarios registrados
-    Para vizualizar su informacion y gestionar sus datos.
+Característica: Consulta de usuarios en la pagina web de Sport10
+  Como administrador de la pagina web
+  Quiero consultar los usuarios registrados
+  Para vizualizar su informacion y gestionar sus datos.
 
   @consultaUsuarios
 
